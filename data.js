@@ -7,7 +7,7 @@ const portfolioData = {
   },
   "contact": {
     "linkedin": "https://linkedin.com/in/dharani1014",
-    "github": "https://github.com/dharanimai14",
+    "github": "https://github.com/dharaneyogees",
     "email": "dharanimai14@gmail.com"
   },
   "skills": [
